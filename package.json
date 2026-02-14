@@ -1,0 +1,12 @@
+{
+  "name": "sql-lm-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd src-ui && npm run dev",
+    "build": "cd src-ui && npm run build",
+    "tauri": "cd src-ui && npm run tauri",
+    "sidecar": "cd sidecar-java && mvn exec:java",
+    "test": "cd src-ui && npm run test"
+  }
+}

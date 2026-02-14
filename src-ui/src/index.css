@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface-0: #f8f9fb;
+    --surface-1: #f0f1f5;
+    --surface-2: #e4e6ed;
+    --surface-3: #d1d4de;
+    --text-primary: #1a1c23;
+    --text-secondary: #4b5068;
+    --text-muted: #8a8fa8;
+    --border: #d1d4de;
+  }
+  .dark {
+    --surface-0: #0f1117;
+    --surface-1: #161822;
+    --surface-2: #1e2030;
+    --surface-3: #272a3e;
+    --text-primary: #e8e9ed;
+    --text-secondary: #a0a4b8;
+    --text-muted: #6b7084;
+    --border: #2e3148;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--surface-0);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--surface-1); }
+::-webkit-scrollbar-thumb { background: var(--surface-3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--surface-2); }
+
+/* React Flow overrides - use CSS variables for theming */
+.react-flow__background {
+  background-color: var(--surface-0) !important;
+}
+
+.react-flow__minimap {
+  background-color: var(--surface-1) !important;
+  border: 1px solid var(--surface-3) !important;
+  border-radius: 6px !important;
+}
+
+.react-flow__controls {
+  border: 1px solid var(--surface-3) !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background-color: var(--surface-2) !important;
+  border-bottom: 1px solid var(--surface-3) !important;
+  fill: var(--text-primary) !important;
+}
+
+.react-flow__controls-button:hover {
+  background-color: var(--surface-3) !important;
+}

@@ -1,0 +1,31 @@
+{
+  "productName": "SQL LM Assistant",
+  "version": "1.0.0",
+  "identifier": "com.sqllm.assistant",
+  "build": {
+    "frontendDist": "../src-ui/dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "cd ../src-ui && npm run dev",
+    "beforeBuildCommand": "cd ../src-ui && npm run build"
+  },
+  "app": {
+    "title": "SQL LM Assistant",
+    "windows": [
+      {
+        "title": "SQL LM Assistant",
+        "width": 1400,
+        "height": 900,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "plugins": {
+    "shell": {
+      "open": true
+    }
+  }
+}

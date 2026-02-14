@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+src-ui/node_modules/
+
+# Build outputs
+src-ui/dist/
+src-tauri/target/
+sidecar-java/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Rust
+*.pdb
+
+# Java
+*.class
+*.jar
+!sidecar-java/target/*.jar
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Tauri
+WixTools/
